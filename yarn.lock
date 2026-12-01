@@ -7649,7 +7649,7 @@ __metadata:
     ember-welcome-page: "npm:^8.0.6"
     eslint: "npm:^7.32.0"
     eslint-config-prettier: "npm:^8.10.2"
-    eslint-plugin-ember: "npm:^13.11.8"
+    eslint-plugin-ember: "npm:^13.11.9"
     eslint-plugin-node: "npm:^11.1.0"
     eslint-plugin-prettier: "npm:^3.4.1"
     eslint-plugin-qunit: "npm:^6.2.0"
@@ -8249,9 +8249,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-ember@npm:^13.11.8":
-  version: 13.11.8
-  resolution: "eslint-plugin-ember@npm:13.11.8"
+"eslint-plugin-ember@npm:^13.11.9":
+  version: 13.11.9
+  resolution: "eslint-plugin-ember@npm:13.11.9"
   dependencies:
     "@ember-data/rfc395-data": "npm:^0.0.4"
     aria-query: "npm:^5.3.2"
@@ -8276,7 +8276,7 @@ __metadata:
   peerDependenciesMeta:
     "@typescript-eslint/parser":
       optional: true
-  checksum: 10c0/fa31b7e08ba8e06f3b0dc9d722111393961ff665b5bd55355b40a31709c96674ec1f3aa7d1064ccd1242801e2b11bb739bb45848c411e8f9a4f5d47e10b3cf39
+  checksum: 10c0/6b34440c2973217f655d928d84a67b28edad76d3e4d961592e4b72838388c0e4fba9cd1417f7136630368c727cf6c20e8a2aa8a016eb97a024ee963408ee2590
   languageName: node
   linkType: hard
 
