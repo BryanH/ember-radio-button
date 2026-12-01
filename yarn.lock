@@ -13318,9 +13318,9 @@ __metadata:
   linkType: hard
 
 "mout@npm:^1.0.0":
-  version: 1.2.2
-  resolution: "mout@npm:1.2.2"
-  checksum: 10c0/b5dce858fc5d4ba978af6e3715e0ca020390977f18990c001a62c3b765065657ff06f3dd32f2c727a3ed8e13686884c3ee201968365768c5fd4f724ee13f52c9
+  version: 1.2.4
+  resolution: "mout@npm:1.2.4"
+  checksum: 10c0/73197862075bc073e4ca268802b6919e339342a0daf1067245a9b717931e4fb88b9073407c4fd5d1cbdf3543f1dd0665ddba9ce9aaafbc20a5f4727feeb7fe08
   languageName: node
   linkType: hard
 
