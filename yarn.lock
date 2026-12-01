@@ -10553,18 +10553,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"http-proxy@npm:^1.13.1":
-  version: 1.18.0
-  resolution: "http-proxy@npm:1.18.0"
-  dependencies:
-    eventemitter3: "npm:^4.0.0"
-    follow-redirects: "npm:^1.0.0"
-    requires-port: "npm:^1.0.0"
-  checksum: 10c0/3bbd5d787865fb3030304f30c2d472b26017857ce34c06a46b0d0beeb33ce40369b8e3d8715a18a979d201bdbf75c8288bda7b38039cffe1d0bdea1cdd9cc334
-  languageName: node
-  linkType: hard
-
-"http-proxy@npm:^1.18.1":
+"http-proxy@npm:^1.13.1, http-proxy@npm:^1.18.1":
   version: 1.18.1
   resolution: "http-proxy@npm:1.18.1"
   dependencies:
