@@ -18151,9 +18151,9 @@ __metadata:
   linkType: hard
 
 "underscore@npm:>=1.8.3":
-  version: 1.9.2
-  resolution: "underscore@npm:1.9.2"
-  checksum: 10c0/2532921a703be9d8f0de2d5b510f979c43a74cbb32bde5dcb544b26ebcbcbbd9f5e28b8e16fc8ee3aec8ac5492b2a4b26f156b43a12b3c2155bcf8b70ba9918d
+  version: 1.13.8
+  resolution: "underscore@npm:1.13.8"
+  checksum: 10c0/6677688daeda30484823e77c0b89ce4dcf29964a77d5a06f37299c007ab4bb1c66a0ff75e0d274620b62a1fe2a6ba29879f8214533ca611d71a1ae504f2bfc9b
   languageName: node
   linkType: hard
 
